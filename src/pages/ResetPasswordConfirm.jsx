@@ -8,7 +8,7 @@ const ResetPasswordConfirm = () => {
   const navigate = useNavigate();
   const { register, handleSubmit, reset } = useForm();
   const [loading, setLoading] = useState(false);
-  const [message, setMessage] = useState(""); // for success or error messages
+  const [message, setMessage] = useState("");
   const [error, setError] = useState("");
 
   const onSubmit = async (data) => {
@@ -24,9 +24,9 @@ const ResetPasswordConfirm = () => {
       });
 
       setMessage("Password reset successful! Redirecting to login...");
-      reset(); // clear input field
+      reset();
 
-      setTimeout(() => navigate("/login"), 2000); // redirect after 2s
+      setTimeout(() => navigate("/login"), 2000);
     } catch (err) {
       setError("Failed to reset password. Please try again.");
       console.error(err);

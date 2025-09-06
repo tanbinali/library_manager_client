@@ -22,7 +22,7 @@ const Login = () => {
 
     if (res.success) {
       setSuccessMsg("Login successful! Redirecting...");
-      setShouldRedirect(true); // trigger redirect in useEffect
+      setShouldRedirect(true);
     } else if (res.message?.includes("not activated")) {
       setSuccessMsg(
         "Account not activated. Check your email for the activation link."

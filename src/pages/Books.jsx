@@ -9,7 +9,7 @@ const BooksPage = () => {
   useEffect(() => {
     const fetchBooks = async () => {
       try {
-        const res = await apiClient.get("/books/"); // adjust endpoint
+        const res = await apiClient.get("/books/");
         setBooks(res.data);
       } catch (err) {
         console.error(err);

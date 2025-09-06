@@ -5,7 +5,7 @@ import apiClient from "../services/api-client";
 const ResetPassword = () => {
   const { register, handleSubmit } = useForm();
   const [message, setMessage] = useState("");
-  const [loading, setLoading] = useState(false); // New loading state
+  const [loading, setLoading] = useState(false);
 
   const onSubmit = async (data) => {
     setLoading(true);
@@ -31,14 +31,14 @@ const ResetPassword = () => {
             placeholder="Email"
             className="input input-bordered w-full"
             {...register("email", { required: true })}
-            disabled={loading} // Disable input while loading
+            disabled={loading}
           />
           <button
             type="submit"
             className={`btn btn-primary w-full ${
               loading ? "opacity-50 cursor-not-allowed" : ""
             }`}
-            disabled={loading} // Disable button while loading
+            disabled={loading}
           >
             {loading ? "Sending..." : "Send Reset Email"}
           </button>
